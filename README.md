@@ -61,9 +61,8 @@ K(n)\leq
 
 ## 5. 研究ページ
 
-- [証明・既知の上界](Proofs.md)
+- [既知の上界に関する証明](Proofs.md)
 - [補題集](Lemmas.md)
-- [仮説・予想](Conjectures.md)
 
 ## 6. 主要参考文献
 
