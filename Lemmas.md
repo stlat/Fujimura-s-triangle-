@@ -17,22 +17,22 @@
 $`n\geq3`$ において、
 
 $$
-K(n)\\leq\\left\\lfloor\\frac{n(n-2)}{3}\\right\\rfloor
+K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor
 $$
 
-証明は別文書「[既知上界の証明](Proofs.md)」の補題 2.1 を参照。
+証明 : [定理 T（田村の上界）](Proofs.md#2-田村の上界-tamuras-upper-bound)
 
 ### 補題 2.2：Clément–Bader の改良上界（2007）
 
 $`n\geq3`$ において、
 
 $$
-K(n)\\leq\\left\\lfloor\\frac{n(n-2)}{3}\\right\\rfloor-\\mathbf{1}_{\\{n\\bmod6\\in\\{0,2\\}\\}}
+K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor-\mathbf{1}_{\{n\bmod6\in\{0,2\}\}}
 $$
 
 ここで $`\mathbf{1}_{A}`$ は、条件 $`A`$ が成立するとき1、成立しないとき0となる指示関数である。
 
-証明は別文書「[既知上界の証明](Proofs.md)」の補題 2.2 を参照。
+証明 : [定理 CB（Clément–Bader の改良上界）](Proofs.md#3-clémentbader-の改良上界2007)
 
 ## 3. 最適性が証明されている無限系列
 
@@ -43,27 +43,29 @@ $$
 **(1) $`n=2\cdot2^t+1`$ のとき**
 
 $$
-\\boxed{K(n)=\\frac{n(n-2)}{3}}
+\boxed{K(n)=\frac{n(n-2)}{3}}
 $$
 
 **(2) $`n=6\cdot2^t+1`$ のとき**
 
 $$
-\\boxed{K(n)=\\frac{n(n-2)-2}{3}}
+\boxed{K(n)=\frac{n(n-2)-2}{3}}
 $$
 
 **(3) $`n=14\cdot2^t+1`$ のとき**
 
 $$
-\\boxed{K(n)=\\frac{n(n-2)}{3}}
+\boxed{K(n)=\frac{n(n-2)}{3}}
 $$
 
 **(4) $`n=18\cdot2^t+1`$ のとき**
 
 $$
-\\boxed{K(n)=\\frac{n(n-2)-2}{3}}
+\boxed{K(n)=\frac{n(n-2)-2}{3}}
 $$
 
 各系列は $`t\geq0`$ で成立する。
 
-証明・構成の説明は、[証明集の該当箇所](Proofs.md#5-最適性が証明されている無限系列)を参照。系列の初期値については、証明集の表および関連する別表も併せて参照。
+証明 : [最適性が証明されている無限系列](Proofs.md#5-最適性が証明されている無限系列)
+
+別表 : 配置図・構成例を掲載した別表のリンク先は、現行リポジトリ内で特定できていないため未設定。
