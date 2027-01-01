@@ -44,29 +44,29 @@ $$
 
    $$
    \boxed{K(n)=\frac{n(n-2)}{3}}
-$$
+   $$
 
 2. $`n=6\cdot2^t+1`$ のとき
 
    $$
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
-$$
+   $$
 
 3. $`n=14\cdot2^t+1`$ のとき
 
    $$
    \boxed{K(n)=\frac{n(n-2)}{3}}
-$$
+   $$
 
 4. $`n=18\cdot2^t+1`$ のとき
 
    $$
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
-$$
+   $$
 
 各系列は $`t\geq0`$ で成立する。
 
-**証明**：各系列の直線配置の構成については、参考文献を参照。
+**証明**：各系列の構成・証明の出典は、対応する原論文を参照。
 
 **初期値**
 
@@ -86,9 +86,3 @@ $$
 $$
 
 となり、第2系列と重複する。$`t=0`$ の $`n=4`$ については、別途 $`K(4)=2`$ が確定している。
-
-**参考文献**
-
-1. N. Bartholdi, J. Blanc, S. Loisel, [On Simple Arrangements of Lines and Pseudo-Lines in P² and R² with the Maximum Number of Triangles](https://arxiv.org/abs/0706.0723) (2007).
-2. R. Parpalak and D. Utkin, [The 18·2ᵗ+1 Triangle-Maximal Series of Straight Lines](https://arxiv.org/abs/2604.22035) (2026).
-3. [Wolfram MathWorld – Kobon Triangle](https://mathworld.wolfram.com/KobonTriangle.html).
