@@ -16,9 +16,9 @@
 
 $`n\geq3`$ において、
 
-```math
+$
 K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor
-```
+$$
 
 証明は別文書「[既知上界の証明](Proofs.md)」の補題 2.1 を参照。
 
@@ -26,9 +26,9 @@ K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor
 
 $`n\geq3`$ において、
 
-```math
+$
 K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor-\mathbf{1}_{\{n\bmod6\in\{0,2\}\}}
-```
+$$
 
 ここで $`\mathbf{1}_{A}`$ は、条件 $`A`$ が成立するとき1、成立しないとき0となる指示関数である。
 
@@ -42,27 +42,27 @@ K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor-\mathbf{1}_{\{n\bmod6\in\{0,2\
 
 1. $`n=2\cdot2^t+1`$ のとき
 
-   ```math
+   $
    \boxed{K(n)=\frac{n(n-2)}{3}}
-   ```
+$$
 
 2. $`n=6\cdot2^t+1`$ のとき
 
-   ```math
+   $
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
-   ```
+$$
 
 3. $`n=14\cdot2^t+1`$ のとき
 
-   ```math
+   $
    \boxed{K(n)=\frac{n(n-2)}{3}}
-   ```
+$$
 
 4. $`n=18\cdot2^t+1`$ のとき
 
-   ```math
+   $
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
-   ```
+$$
 
 各系列は $`t\geq0`$ で成立する。
 
@@ -81,9 +81,9 @@ K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor-\mathbf{1}_{\{n\bmod6\in\{0,2\
 
 $`3\cdot2^t+1`$ は独立した系列ではない。$`t\geq1`$ では
 
-```math
+$
 3\cdot2^t+1=6\cdot2^{t-1}+1
-```
+$$
 
 となり、第2系列と重複する。$`t=0`$ の $`n=4`$ については、別途 $`K(4)=2`$ が確定している。
 
