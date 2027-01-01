@@ -26,7 +26,7 @@ n\geq3
 
 **結論**
 
-```
+```math
 \boxed{
 K(n)\leq
 \left\lfloor\frac{n(n-2)}{3}\right\rfloor
@@ -49,7 +49,7 @@ n\geq3
 
 **結論**
 
-```
+```math
 \boxed{
 K(n)\leq
 \left\lfloor\frac{n(n-2)}{3}\right\rfloor
