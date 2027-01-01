@@ -20,7 +20,7 @@ $$
 K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor
 $$
 
-証明 : [定理 T（田村の上界）](Proofs.md#2-田村の上界-tamuras-upper-bound)
+証明 : [定理 T（田村の上界）](Proofs.md#定理-t)
 
 ### 補題 2.2：Clément–Bader の改良上界（2007）
 
@@ -32,7 +32,7 @@ $$
 
 ここで $`\mathbf{1}_{A}`$ は、条件 $`A`$ が成立するとき1、成立しないとき0となる指示関数である。
 
-証明 : [定理 CB（Clément–Bader の改良上界）](Proofs.md#3-clémentbader-の改良上界2007)
+証明 : [定理 CB（Clément–Bader の改良上界）](Proofs.md#定理-cb)
 
 ## 3. 最適性が証明されている無限系列
 
