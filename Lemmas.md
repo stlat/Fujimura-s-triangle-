@@ -16,7 +16,7 @@
 
 $`n\geq3`$ において、
 
-$
+$$
 K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor
 $$
 
@@ -26,7 +26,7 @@ $$
 
 $`n\geq3`$ において、
 
-$
+$$
 K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor-\mathbf{1}_{\{n\bmod6\in\{0,2\}\}}
 $$
 
@@ -42,25 +42,25 @@ $$
 
 1. $`n=2\cdot2^t+1`$ のとき
 
-   $
+   $$
    \boxed{K(n)=\frac{n(n-2)}{3}}
 $$
 
 2. $`n=6\cdot2^t+1`$ のとき
 
-   $
+   $$
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
 $$
 
 3. $`n=14\cdot2^t+1`$ のとき
 
-   $
+   $$
    \boxed{K(n)=\frac{n(n-2)}{3}}
 $$
 
 4. $`n=18\cdot2^t+1`$ のとき
 
-   $
+   $$
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
 $$
 
@@ -81,7 +81,7 @@ $$
 
 $`3\cdot2^t+1`$ は独立した系列ではない。$`t\geq1`$ では
 
-$
+$$
 3\cdot2^t+1=6\cdot2^{t-1}+1
 $$
 
