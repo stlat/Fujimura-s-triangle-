@@ -68,63 +68,81 @@ K(n)\leq
 
 **定義域・仮定**
 
-\(t\) は非負整数とする。\(n\) 本の直線で作る互いに重ならない三角形の最大個数を \(K(n)\) とする。
+\(t\) は非負整数とする。\(K(n)\) は、平面上の \(n\) 本の直線で作る互いに重ならない有界三角形の最大個数とする。
 
 **結論**
 
-次の4系列では、構成による下界と一般上界が一致し、最大三角形数が確定している。
+次の4系列では、すべての \(t\geq0\) について最大三角形数が確定している。
 
 1. \(n=2\cdot2^t+1\) のとき
-
-   ```math
+   \[
    \boxed{K(n)=\frac{n(n-2)}{3}}
-   ```
+   \]
 
 2. \(n=6\cdot2^t+1\) のとき
-
-   ```math
+   \[
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
-   ```
+   \]
 
 3. \(n=14\cdot2^t+1\) のとき
-
-   ```math
+   \[
    \boxed{K(n)=\frac{n(n-2)}{3}}
-   ```
+   \]
 
 4. \(n=18\cdot2^t+1\) のとき
-
-   ```math
+   \[
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
-   ```
+   \]
 
-ここでいう「確定」は、単に右辺の個数を実現する配置が知られているという意味ではない。各系列のすべての \(t\geq0\) について、実現配置が一般上界
+第2系列と第4系列の右辺は、該当する \(n\) について
+\[
+\frac{n(n-2)-2}{3}
+=
+\left\lfloor\frac{n(n-2)}{3}\right\rfloor
+\]
+である。
 
-```math
-K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor
-```
+**最適性の根拠**
 
-に達するため、右辺が最大値であることを意味する。
+各系列について、次の二つが成立する。
 
-**証明の根拠**
+- **上界：** 田村の一般上界
+  \[
+  K(n)\leq\left\lfloor\frac{n(n-2)}{3}\right\rfloor.
+  \]
+- **構成：** 各系列のすべての \(t\geq0\) について、上界と同数の三角形を持つ直線配置が構成される。
 
-- 最初の3系列は、Forge–Ramírez Alfonsín および Bartholdi–Blanc–Loisel による反復的な配置構成に基づく。初期配置から直線本数を \(n\mapsto2n-1\) とする反復操作を行い、各段階で上界に達する配置を得る。
-- 第4系列は Parpalak–Utkin (2026) による。19本の直線による初期配置が反復構成の条件を満たすことを、計算機支援の区間検証および組合せ論的検証で確認し、同じ反復操作によって \(n=18\cdot2^t+1\) の全段階で上界に達することを示した。
+したがって、構成で得られる個数が上界に一致し、各系列の最大値が確定する。これは単なる下界や構成例の記録ではない。
 
-**証明文書・原典への対応**
+**構成法と出典**
 
-- Bartholdi, Blanc, Loisel, [On Simple Arrangements of Lines and Pseudo-Lines in P² and R² with the Maximum Number of Triangles](https://arxiv.org/abs/0706.0723) (2007).
-- Parpalak and Utkin, [The 18·2ᵗ+1 Triangle-Maximal Series of Straight Lines](https://arxiv.org/abs/2604.22035) (2026).
-- 系列と最大値の一覧：[Wolfram MathWorld – Kobon Triangle](https://mathworld.wolfram.com/KobonTriangle.html)。
+- \(n=2\cdot2^t+1\)：Forge–Ramírez Alfonsín の反復構成に由来する。初期配置から直線本数を \(n\mapsto2n-1\) とする操作を反復する。
+- \(n=6\cdot2^t+1\) および \(n=14\cdot2^t+1\)：Bartholdi–Blanc–Loisel (2007) の定理 1.3 による。初期配置と反復構成により、各段階で上界に達する。
+- \(n=18\cdot2^t+1\)：Bartholdi–Blanc–Loisel (2007) は対応する擬直線配置の系列を示した。Parpalak–Utkin (2026) は19本の実直線による初期配置が反復構成の条件を満たすことを、計算機支援の区間検証および組合せ論的検証によって確認し、実直線の無限系列として確立した。
 
-**注意**
+**初期値の確認**
 
-\(3\cdot2^t+1\) は独立した第5の系列ではない。\(t\geq1\) では
+| 系列 | \(t=0\) | \(t=1\) | \(t=2\) | \(t=3\) |
+|---|---:|---:|---:|---:|
+| \(2\cdot2^t+1\) | 3 | 5 | 9 | 17 |
+| \(6\cdot2^t+1\) | 7 | 13 | 25 | 49 |
+| \(14\cdot2^t+1\) | 15 | 29 | 57 | 113 |
+| \(18\cdot2^t+1\) | 19 | 37 | 73 | 145 |
 
-```math
-3\cdot2^t+1=6\cdot2^{t-1}+1
-```
+**係数の重複について**
 
-となり、第2系列の一部と重複する。\(t=0\) の \(n=4\) は別途 \(K(4)=2\) として確定している。
+\(n=a\cdot2^t+1\) の形で係数を比較すると、
+\[
+3\cdot2^t+1=6\cdot2^{t-1}+1\qquad(t\geq1)
+\]
+であるため、\(3\cdot2^t+1\) は独立した第5の無限系列ではなく、第2系列と同じ系列である。ただし \(t=0\) の \(n=4\) は、この系列の \(t\geq0\) の範囲には含まれず、別途 \(K(4)=2\) と確定している。
 
-また、Parpalak–Utkin (2026) が構成した \(n=6\cdot2^t+2\) の系列は、Blanc の単純配置上界を超える配置の系列であり、ここに列挙した「最大値が確定した系列」とは区別する。
+**原典・参照先**
+
+1. N. Bartholdi, J. Blanc, S. Loisel, [On simple arrangements of lines and pseudo-lines in P² and R² with the maximum number of triangles](https://arxiv.org/abs/0706.0723) (2007), 特に Theorem 1.3 および Proposition 3.1。
+2. R. Parpalak and D. Utkin, [The 18·2ᵗ+1 Triangle-Maximal Series of Straight Lines](https://arxiv.org/abs/2604.22035) (2026)。
+3. [Wolfram MathWorld – Kobon Triangle](https://mathworld.wolfram.com/KobonTriangle.html), exact infinite series の一覧。
+
+**関連するが、ここには含めない結果**
+
+Parpalak–Utkin (2026) が示した \(n=41\) および \(n=45\) の上界達成配置は、既知の反復操作を1回適用した個別の最適配置であり、上記のような無限系列として証明されたものではない。また、\(n=6\cdot2^t+2\) の系列は単純配置に対する Blanc の上界を超える配置の系列であり、一般の \(K(n)\) の最大値が確定した上記4系列とは区別する。
