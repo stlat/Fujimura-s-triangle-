@@ -26,7 +26,7 @@ n\geq3
 
 **結論**
 
-```math
+```
 \boxed{
 K(n)\leq
 \left\lfloor\frac{n(n-2)}{3}\right\rfloor
@@ -49,7 +49,7 @@ n\geq3
 
 **結論**
 
-```math
+```
 \boxed{
 K(n)\leq
 \left\lfloor\frac{n(n-2)}{3}\right\rfloor
@@ -78,25 +78,25 @@ $`t`$ は非負整数とする。$`K(n)`$ は、$`n`$ 本の直線で作る互�
 
    ```math
    \boxed{K(n)=\frac{n(n-2)}{3}}
-   ```math
+   ```
 
 2. $`n=6\cdot2^t+1`$ のとき
 
    ```math
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
-   ```math
+   ```
 
 3. $`n=14\cdot2^t+1`$ のとき
 
    ```math
    \boxed{K(n)=\frac{n(n-2)}{3}}
-   ```math
+   ```
 
 4. $`n=18\cdot2^t+1`$ のとき
 
    ```math
    \boxed{K(n)=\frac{n(n-2)-2}{3}}
-   ```math
+   ```
 
 いずれも各 $`t\geq0`$ について成立する。第2系列と第4系列では、右辺は田村の上界の整数値に一致する。
 
@@ -119,7 +119,7 @@ $`3\cdot2^t+1`$ は独立した系列ではない。$`t\geq1`$ では
 
 ```math
 3\cdot2^t+1=6\cdot2^{t-1}+1
-```math
+```
 
 となり、第2系列と重複する。$`t=0`$ の $`n=4`$ については、別途 $`K(4)=2`$ が確定している。
 
